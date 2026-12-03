@@ -1,5 +1,6 @@
 import Image from "next/image";
 import TodoList from "./TodoList";
+import RandomNumber from "./RandomNumber";
 
 export default function Home() {
   return (
@@ -64,6 +65,7 @@ export default function Home() {
             Documentation
           </a>
         </div>
+        <RandomNumber />
         <TodoList />
       </main>
     </div>
