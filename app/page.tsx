@@ -1,4 +1,5 @@
 import Image from "next/image";
+import TodoList from "./TodoList";
 
 export default function Home() {
   return (
@@ -63,6 +64,7 @@ export default function Home() {
             Documentation
           </a>
         </div>
+        <TodoList />
       </main>
     </div>
   );

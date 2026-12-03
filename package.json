@@ -1,23 +1,30 @@
 {
   "name": "aws-amplify-react-test",
-  "version": "1.0.0",
-  "description": "aws-amplify-react-test",
-  "main": "index.js",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "sandbox": "ampx sandbox"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/xzela/aws-amplify-react-test.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/xzela/aws-amplify-react-test/issues"
   },
   "homepage": "https://github.com/xzela/aws-amplify-react-test#readme",
+  "license": "ISC",
+  "dependencies": {
+    "aws-amplify": "^6.22.2",
+    "@aws-amplify/adapter-nextjs": "^1.8.1",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
   "devDependencies": {
     "@aws-amplify/backend": "^1.25.1",
     "@aws-amplify/backend-cli": "^1.10.1",
@@ -25,9 +32,13 @@
     "constructs": "^10.8.1",
     "esbuild": "^0.28.2",
     "tsx": "^4.23.15",
-    "typescript": "^5.9.3"
-  },
-  "dependencies": {
-    "aws-amplify": "^6.22.2"
+    "typescript": "^5.9.3",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3"
   }
 }
