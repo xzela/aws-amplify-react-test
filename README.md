@@ -20,7 +20,7 @@ amplify_outputs.json     # generated, git-ignored
 nvm use
 npm install
 npm run sandbox   # deploys a personal cloud sandbox and writes amplify_outputs.json
-npm run dev       # in another terminal
+npm run dev       # in another terminal.
 ```
 
 `amplify_outputs.json` must exist before `next dev` / `next build` — the sandbox creates it locally,
