@@ -4,10 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/ensure-amplify-outputs.mjs && next build",
     "start": "next start",
     "lint": "eslint",
-    "sandbox": "ampx sandbox"
+    "sandbox": "ampx sandbox",
+    "backend:production": "ampx sandbox --once --identifier production --outputs-out-dir config/production-tmp && mv config/production-tmp/amplify_outputs.json config/amplify.production.json && rmdir config/production-tmp"
   },
   "repository": {
     "type": "git",
